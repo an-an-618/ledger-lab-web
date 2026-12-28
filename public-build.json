@@ -1,0 +1,95 @@
+{
+  "edition": "public",
+  "files": [
+    {
+      "name": "Quiz3_复习手册.html",
+      "sha256": "4809aae8dab5ce00c6a165f91767d4638de8e65461ca1d7a82ef7d554ed4f679"
+    },
+    {
+      "name": "Quiz3_复习手册.md",
+      "sha256": "45d05fbe97d2c37dbbc0eedf53ec9dc106cd9f6e894f064dff77d98310cc2cfa"
+    },
+    {
+      "name": "README.md",
+      "sha256": "469ec754c7eb8c58fc7736c2174386572bfd4405c34152010266fdee5c2e934d"
+    },
+    {
+      "name": "app.js",
+      "sha256": "c35cd6eb8c1d16cc1fd191abccfde7363967d725040d8b859cc48439e3f08189"
+    },
+    {
+      "name": "content.js",
+      "sha256": "aa8f675b76dff5cb2d8b4fc986d421425752f8d03e827809421aa6a84748ae88"
+    },
+    {
+      "name": "drills.js",
+      "sha256": "489930dc92b22cc73f3c5b5f8ea9a67403228fcd5ab0587955ba36c3cec60d9d"
+    },
+    {
+      "name": "engine.js",
+      "sha256": "23ed408b1214149c4d264b695159ac6f251d37bea01fa0591c50c0c313a7c945"
+    },
+    {
+      "name": "final-bank.js",
+      "sha256": "e8688b2c4d8ff5831ac9591c604a40eafcc26e3d9112257d8c0e89d258169aa5"
+    },
+    {
+      "name": "final-cases.js",
+      "sha256": "684183e1df1f15534d23fdec2e63110a9d5aaf456ff2436669fd76351a94a4a3"
+    },
+    {
+      "name": "final-content.js",
+      "sha256": "b9bde64e761072ee3de0d9609d5a67f3e00b11f1cd55b2ba1570262024ef70ce"
+    },
+    {
+      "name": "final-engine.js",
+      "sha256": "81b4a60d8d05a38227c08abafc127dd72c761e77c6da5ace66a610f37d0f3288"
+    },
+    {
+      "name": "final-sources.js",
+      "sha256": "d3c82154e57622059b7d008102281fc65fd0a0f565463ed512da36a158f4e680"
+    },
+    {
+      "name": "final-study.js",
+      "sha256": "ea1b98d7ae50af772b4e774a57df3804dc9d415beed5f21e329e7c00c9f885db"
+    },
+    {
+      "name": "final.css",
+      "sha256": "76ed0d8c9272f16d13d46fe2e7a3345cd1104cd892ec74597e64495a51879869"
+    },
+    {
+      "name": "index.html",
+      "sha256": "0129cc7be5316728a58595d31ca41eece528d80c35b4bd96a5d46e762a73c2a4"
+    },
+    {
+      "name": "language-phrases.js",
+      "sha256": "00635c6cde2591fb8b5b303156060b27a88d42d1e08c17cb01628796216c1e74"
+    },
+    {
+      "name": "public-mode.js",
+      "sha256": "acd9129fa9b5d9b9f544fa6537188c7806f1dd58fa320a2fdbe64a6acf475c7f"
+    },
+    {
+      "name": "quiz3-content.js",
+      "sha256": "24b956b07c6af5d9f02c5a772f3e2fec7fa8374b2a70f26a25bcd4e3bbd7dcba"
+    },
+    {
+      "name": "source-snapshots.js",
+      "sha256": "95e99184252a64fade00e4f110622aae958961e3808166027aa4ea190b6fba89"
+    },
+    {
+      "name": "styles.css",
+      "sha256": "e88cbb565c3add4493565d273da05c7433dae434311b1c270396df392a0dca37"
+    },
+    {
+      "name": "synced-content.js",
+      "sha256": "a3741d69c6fbfcf9888d3d3dde8d86ad02d8776e6f4488d8bd36c93e113a1c03"
+    }
+  ],
+  "excluded": [
+    "Original PDF/PPT assets",
+    "Full lecture transcripts and notes",
+    "Private cloud-document URLs",
+    "Local learning progress"
+  ]
+}

@@ -1,0 +1,1 @@
+/* Course summaries are bundled into public content.js. */
